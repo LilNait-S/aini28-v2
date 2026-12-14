@@ -10,8 +10,8 @@ Current public variants/prices are revalidated before preparing/sending an inqui
 
 ## Local development
 
-Use Node 22+ and npm. Run npm ci, then
-node node_modules/next/dist/bin/next dev --port 3002.
+Use Node 22.13+ and pnpm 12.26.0. Run pnpm install --frozen-lockfile, then
+pnpm dev --port 3002.
 Use NEXT_PUBLIC_SITE_URL=http://localhost:3002 for that local process.
 Plush system development uses ports 5173/3000 independently.
 
@@ -32,10 +32,11 @@ customer data. Sanity settings and tokens are no longer required by the website.
 
 ## Validation and release
 
-npm run test:catalog
-npm run lint
-node node_modules/typescript/bin/tsc --noEmit
-npm run build
+pnpm test:catalog
+pnpm test:checkout
+pnpm lint
+pnpm exec tsc --noEmit
+pnpm build
 
 Vercel is connected to the GitHub repository. Review its deployment status before
 checking the public site. Verify published/hidden products, variants, images,
