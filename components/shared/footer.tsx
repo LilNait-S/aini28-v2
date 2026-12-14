@@ -99,6 +99,17 @@ export async function Footer() {
             ) : null}
           </div>
         </div>
+        <p className="mt-12 border-t border-slate-200 pt-6 text-center text-sm text-slate-600">
+          Desarrollado por{" "}
+          <a
+            href="https://naitlabs.com/"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-slate-800 underline-offset-4 hover:text-primary hover:underline"
+          >
+            Naitlabs
+          </a>
+        </p>
       </footer>
     </div>
   )
